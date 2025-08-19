@@ -1,14 +1,14 @@
 import Navbar from "./components/Navbar";
 
-import HomePage from "./pages/HomePage";
-import SignUpPage from "./pages/SignUpPage";
-import LoginPage from "./pages/LoginPage";
-import SettingsPage from "./pages/SettingsPage";
+import HomePage from "./Pages/HomePage.jsx";
+import SignUpPage from "./Pages/SignUpPage";
+import LoginPage from "./Pages/LoginPage";
+import SettingsPage from "./Pages/SettingsPage";
 import ProfilePage from "./Pages/ProfilePage.jsx";
 
 import { Routes, Route, Navigate } from "react-router-dom";
 import { useAuthStore } from "./Store/useAuthStore.js";
-import { useThemeStore } from "./store/useThemeStore";
+import { useThemeStore } from "./Store/useThemeStore.js";
 import { useEffect } from "react";
 
 import { Loader } from "lucide-react";
